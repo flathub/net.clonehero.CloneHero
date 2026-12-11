@@ -33,6 +33,7 @@ modules:
         sha256: 572971d93092283c5d0d52006a26b52ab8e8fb128dcfb42a3496de26c8aa231d
         x-checker-data:
           type: json
+          is-main-source: true
           url: https://api.github.com/repos/clonehero-game/releases/releases/latest
           tag-query: .tag_name
           version-query: .tag_name | sub("^v"; "")
