@@ -28,9 +28,9 @@ modules:
     sources:
       - type: extra-data
         filename: Linux.x86_64-Standalone.tar
-        url: https://github.com/clonehero-game/releases/releases/download/v1.1.0.6142-final/Linux.x86_64-Standalone.tar
-        size: 1172653056
-        sha256: 572971d93092283c5d0d52006a26b52ab8e8fb128dcfb42a3496de26c8aa231d
+        url: https://github.com/clonehero-game/releases/releases/download/v1.1.0.6169-final/Linux.x86_64-Standalone.tar
+        size: 1180300288
+        sha256: fb3cd4761a121042d1129058d591eb4b677d549521cae90c7c2f49c20a5b5c1f
         x-checker-data:
           type: json
           url: https://api.github.com/repos/clonehero-game/releases/releases/latest

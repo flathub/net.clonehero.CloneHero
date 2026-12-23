@@ -45,6 +45,9 @@
   </screenshots>
 
   <releases>
+    <release version="v1.1.0.6169-final" date="2026-12-10">
+      <url type="details">https://github.com/clonehero-game/releases/releases/tag/v1.1.0.6169-final</url>
+    </release>
     <release version="v1.1.0.6142-final" date="2026-06-01">
       <url type="details">https://github.com/clonehero-game/releases/releases/tag/v1.1.0.6142-final</url>
     </release>
